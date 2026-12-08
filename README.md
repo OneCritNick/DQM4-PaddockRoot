@@ -2,7 +2,7 @@
 
 A **root in the Paddock** for **DRAGON QUEST MONSTERS: The Withered World (PC)**. The Paddock has no root, so you
 can't synthesise there: walk out, find a root, come back. This mod plants one right in the Paddock. It's a real root
-from the game, so it works like any root in the field: **Synthesis**, the **Depository** and **Rest** (full heal).
+from the game, so it works like any root in the field: **Synthesis**, the **Depot** and **Rest** (full heal).
 
 Requires **[Mod Hub](https://github.com/OneCritNick/DQM4-ModHub)** (its main download includes UE4SS v4.0.0).
 Please play offline while using mods.
